@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.usmanghanimj2_sketch.twa",
+        "sha256_cert_fingerprints": ["FD:67:C3:74:5D:91:43:1F:E0:25:F9:B8:19:78:1E:80:AE:36:6C:15:DC:80:64:21:28:29:85:29:11:40:51:7F"]
+      }
+    }]
