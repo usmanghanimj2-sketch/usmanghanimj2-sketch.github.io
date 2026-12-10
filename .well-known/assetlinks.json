@@ -5,13 +5,12 @@
         "package_name": "io.github.usmanghanimj2_sketch.twa",
         "sha256_cert_fingerprints": ["FD:67:C3:74:5D:91:43:1F:E0:25:F9:B8:19:78:1E:80:AE:36:6C:15:DC:80:64:21:28:29:85:29:11:40:51:7F"]
       }
-    }[{
+    },
+      {
       "relation": ["delegate_permission/common.handle_all_urls"],
       "target": {
         "namespace": "android_app",
         "package_name": "MYFIRSTAPP.PG",
         "sha256_cert_fingerprints": ["6C:E4:D0:20:DB:C0:BE:BB:08:98:83:AB:32:D5:02:F0:FE:1C:CF:5F:A7:D0:36:A2:4D:6D:F7:C0:D4:42:28:FA"]
       }
-    }]
-
-  }]
+}]
